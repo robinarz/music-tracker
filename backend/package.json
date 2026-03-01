@@ -1,0 +1,19 @@
+{
+  "name": "tracker-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --env-file=.env run --watch src/index.ts",
+    "start": "bun --env-file=.env run src/index.ts",
+    "migrate": "bun --env-file=.env run src/db/migrations.ts",
+    "build": "bun build src/index.ts --outdir=dist --target=bun"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "postgres": "^3.4.8",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

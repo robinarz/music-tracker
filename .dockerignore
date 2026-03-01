@@ -1,0 +1,16 @@
+node_modules
+dist
+*.db
+*.db-shm
+*.db-wal
+.env
+.git
+.gitignore
+.DS_Store
+*.log
+coverage
+.vscode
+.idea
+README.md
+CHANGELOG.md
+*.md
